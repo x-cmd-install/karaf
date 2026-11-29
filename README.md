@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 2 | 109 | 8 | 1 | 3 | 95 |
-| last60d | 2026-09-29 | 2 | 180 | 11 | 7 | 3 | 142 |
-| 90d | 2026-08-30 | 3 | 283 | 11 | 8 | 3 | 204 |
-| last180d | 2026-06-01 | 3 | 391 | 11 | 17 | 3 | 264 |
-| 360d | 2025-12-03 | 6 | 719 | 12 | 59 | 10 | 448 |
-| last720d | 2024-12-08 | 6 | 935 | 12 | 78 | 13 | 673 |
+| 30d | 2026-10-30 | 2 | 107 | 8 | 0 | 3 | 83 |
+| last60d | 2026-09-30 | 2 | 176 | 11 | 5 | 3 | 122 |
+| 90d | 2026-08-31 | 3 | 281 | 11 | 8 | 3 | 196 |
+| last180d | 2026-06-02 | 3 | 391 | 11 | 16 | 3 | 263 |
+| 360d | 2025-12-04 | 6 | 717 | 12 | 57 | 10 | 445 |
+| last720d | 2024-12-09 | 6 | 935 | 12 | 78 | 13 | 673 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:51:02Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:27:32Z._
