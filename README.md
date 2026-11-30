@@ -57,12 +57,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 107 | 8 | 0 | 3 | 83 |
-| last60d | 2026-09-30 | 2 | 176 | 11 | 5 | 3 | 122 |
-| 90d | 2026-08-31 | 3 | 281 | 11 | 8 | 3 | 196 |
-| last180d | 2026-06-02 | 3 | 391 | 11 | 16 | 3 | 263 |
-| 360d | 2025-12-04 | 6 | 717 | 12 | 57 | 10 | 445 |
-| last720d | 2024-12-09 | 6 | 935 | 12 | 78 | 13 | 673 |
+| 30d | 2026-10-31 | 2 | 107 | 8 | 0 | 3 | 83 |
+| last60d | 2026-10-01 | 2 | 171 | 11 | 4 | 3 | 122 |
+| 90d | 2026-09-01 | 3 | 281 | 11 | 8 | 3 | 196 |
+| last180d | 2026-06-03 | 3 | 388 | 11 | 16 | 3 | 263 |
+| 360d | 2025-12-05 | 6 | 717 | 12 | 57 | 10 | 445 |
+| last720d | 2024-12-10 | 6 | 935 | 12 | 78 | 13 | 673 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/karaf). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -73,4 +77,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:27:32Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:10:02Z._
