@@ -1,7 +1,7 @@
 - repo: wikidata
   srcname: Q2858084
   visiblename: Apache Karaf
-  version: 4.4.12
+  version: 4.5.0
   origversion: null
   status: newest
   summary: enterprise platform
