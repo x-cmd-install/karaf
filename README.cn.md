@@ -24,16 +24,6 @@ x install karaf
 | JavaScript | 882 | 113 | 103 | 6 |
 | Sass | 640 | 103 | 130 | 3 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **6.8 / 10**
-
-评分最低的几项:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (3/10) — Found 8/26 approved changesets -- score normalized to 3
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/apache/karaf>
@@ -51,22 +41,18 @@ x install karaf
 
 ## 累计统计
 
-- **发布数**: 6 · **已合并 PR**: 2427 · **开放 PR**: 12 · **已关闭 issue**: 78 · **开放 issue**: 13 · **提交数**: 10274
+- **发布数**: 6 · **已合并 PR**: 2427 · **开放 PR**: 18 · **已关闭 issue**: 78 · **开放 issue**: 13 · **提交数**: 10274
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 107 | 8 | 0 | 3 | 83 |
-| last60d | 2026-10-01 | 2 | 171 | 11 | 4 | 3 | 122 |
-| 90d | 2026-09-01 | 3 | 281 | 11 | 8 | 3 | 196 |
-| last180d | 2026-06-03 | 3 | 388 | 11 | 16 | 3 | 263 |
-| 360d | 2025-12-05 | 6 | 717 | 12 | 57 | 10 | 445 |
-| last720d | 2024-12-10 | 6 | 935 | 12 | 78 | 13 | 673 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/karaf) 上共有 **3** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+| 30d | 2026-11-01 | 2 | 107 | 14 | 0 | 3 | 83 |
+| last60d | 2026-10-02 | 2 | 167 | 17 | 4 | 3 | 122 |
+| 90d | 2026-09-02 | 3 | 278 | 17 | 8 | 3 | 196 |
+| last180d | 2026-06-04 | 3 | 386 | 17 | 16 | 3 | 263 |
+| 360d | 2025-12-06 | 6 | 717 | 18 | 57 | 10 | 445 |
+| last720d | 2024-12-11 | 6 | 935 | 18 | 78 | 13 | 673 |
 
 ## 改进这些数据
 
@@ -77,4 +63,4 @@ karaf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:10:02Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:14:51Z._

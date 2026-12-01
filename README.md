@@ -24,16 +24,6 @@ Total: **191,852** lines of code across **2272** files in the top 5 languages.
 | JavaScript | 882 | 113 | 103 | 6 |
 | Sass | 640 | 103 | 130 | 3 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.8 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (3/10) — Found 8/26 approved changesets -- score normalized to 3
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/apache/karaf>
@@ -51,22 +41,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 2427 · **Open PRs**: 12 · **Closed issues**: 78 · **Open issues**: 13 · **Commits**: 10274
+- **Releases**: 6 · **Merged PRs**: 2427 · **Open PRs**: 18 · **Closed issues**: 78 · **Open issues**: 13 · **Commits**: 10274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 107 | 8 | 0 | 3 | 83 |
-| last60d | 2026-10-01 | 2 | 171 | 11 | 4 | 3 | 122 |
-| 90d | 2026-09-01 | 3 | 281 | 11 | 8 | 3 | 196 |
-| last180d | 2026-06-03 | 3 | 388 | 11 | 16 | 3 | 263 |
-| 360d | 2025-12-05 | 6 | 717 | 12 | 57 | 10 | 445 |
-| last720d | 2024-12-10 | 6 | 935 | 12 | 78 | 13 | 673 |
-
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/karaf). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+| 30d | 2026-11-01 | 2 | 107 | 14 | 0 | 3 | 83 |
+| last60d | 2026-10-02 | 2 | 167 | 17 | 4 | 3 | 122 |
+| 90d | 2026-09-02 | 3 | 278 | 17 | 8 | 3 | 196 |
+| last180d | 2026-06-04 | 3 | 386 | 17 | 16 | 3 | 263 |
+| 360d | 2025-12-06 | 6 | 717 | 18 | 57 | 10 | 445 |
+| last720d | 2024-12-11 | 6 | 935 | 18 | 78 | 13 | 673 |
 
 ## Improve this data
 
@@ -77,4 +63,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:10:02Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:14:51Z._
