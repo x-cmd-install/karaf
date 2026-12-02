@@ -7,7 +7,7 @@ about:
   latestVersion: "karaf-4.5.0"
   latestRelease: "karaf-4.5.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T16:14:18Z
+  collectedAt: 2026-12-02T21:29:27Z
 timeline:
   created: 2010-08-12
   lastCommit: 2026-11-24
@@ -37,39 +37,39 @@ language:
 totalBytes: 8460252
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 2
-    mergedPR: 107
+    mergedPR: 100
     openPR: 14
     closedIssue: 0
     openIssue: 3
     commit: 83
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 2
-    mergedPR: 167
+    mergedPR: 165
     openPR: 17
     closedIssue: 4
     openIssue: 3
     commit: 122
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 3
-    mergedPR: 278
+    mergedPR: 275
     openPR: 17
     closedIssue: 8
     openIssue: 3
     commit: 196
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 3
-    mergedPR: 386
+    mergedPR: 384
     openPR: 17
     closedIssue: 16
     openIssue: 3
     commit: 263
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 6
     mergedPR: 717
     openPR: 18
@@ -77,7 +77,7 @@ recent:
     openIssue: 10
     commit: 445
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 6
     mergedPR: 935
     openPR: 18
@@ -93,7 +93,7 @@ total:
   commit: 10274
 ---
 path: /home/runner/.x-repo/github.com/apache/karaf
-collectedAt: 2026-12-01T16:14:31Z
+collectedAt: 2026-12-02T21:29:42Z
 loc:
   Java:
     code: 143699
