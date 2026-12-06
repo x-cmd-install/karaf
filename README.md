@@ -33,26 +33,26 @@ Total: **191,917** lines of code across **2272** files in the top 5 languages.
 ## Release
 
 - **Latest**: `karaf-4.5.0` (2026-11-22)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-06
 
 ## Popularity
 
-- **Stars**: 722 · **Forks**: 672 · **Open issues**: 92 · **Contributors**: 173
+- **Stars**: 722 · **Forks**: 672 · **Open issues**: 94 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 2436 · **Open PRs**: 17 · **Closed issues**: 79 · **Open issues**: 13 · **Commits**: 10280
+- **Releases**: 6 · **Merged PRs**: 2437 · **Open PRs**: 17 · **Closed issues**: 79 · **Open issues**: 15 · **Commits**: 10281
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 97 | 13 | 1 | 3 | 89 |
-| last60d | 2026-10-06 | 2 | 168 | 15 | 5 | 3 | 128 |
-| 90d | 2026-09-06 | 3 | 282 | 16 | 9 | 3 | 202 |
-| last180d | 2026-06-08 | 3 | 388 | 16 | 17 | 3 | 269 |
-| 360d | 2025-12-10 | 6 | 722 | 17 | 58 | 10 | 451 |
-| last720d | 2024-12-15 | 6 | 944 | 17 | 79 | 13 | 679 |
+| 30d | 2026-11-06 | 2 | 95 | 13 | 1 | 5 | 66 |
+| last60d | 2026-10-07 | 2 | 167 | 15 | 4 | 5 | 122 |
+| 90d | 2026-09-07 | 3 | 277 | 16 | 9 | 5 | 175 |
+| last180d | 2026-06-09 | 3 | 386 | 16 | 17 | 5 | 257 |
+| 360d | 2025-12-11 | 6 | 722 | 17 | 54 | 12 | 450 |
+| last720d | 2024-12-16 | 6 | 945 | 17 | 79 | 15 | 680 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:35:05Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:36:07Z._
