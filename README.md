@@ -14,13 +14,13 @@ x install karaf
 
 ## Code insight
 
-Total: **193,513** lines of code across **2281** files in the top 5 languages.
+Total: **194,348** lines of code across **2285** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 145,065 | 45,701 | 26,838 | 1726 |
-| Xml | 33,669 | 9,185 | 3,257 | 499 |
-| AsciiDoc | 11,229 | 615 | 3,806 | 47 |
+| Java | 145,877 | 45,845 | 26,981 | 1729 |
+| Xml | 33,677 | 9,201 | 3,257 | 500 |
+| AsciiDoc | 11,244 | 615 | 3,813 | 47 |
 | JavaScript | 882 | 113 | 103 | 6 |
 | Sass | 640 | 103 | 130 | 3 |
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `karaf-4.5.0` (2026-11-22)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 724 · **Forks**: 672 · **Open issues**: 95 · **Contributors**: 174
+- **Stars**: 724 · **Forks**: 672 · **Open issues**: 95 · **Contributors**: 175
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 2487 · **Open PRs**: 11 · **Closed issues**: 82 · **Open issues**: 13 · **Commits**: 10312
+- **Releases**: 6 · **Merged PRs**: 2508 · **Open PRs**: 7 · **Closed issues**: 83 · **Open issues**: 12 · **Commits**: 10323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 99 | 7 | 4 | 3 | 67 |
-| last60d | 2026-10-17 | 2 | 194 | 8 | 6 | 3 | 146 |
-| 90d | 2026-09-17 | 3 | 275 | 10 | 12 | 3 | 196 |
-| last180d | 2026-06-19 | 3 | 425 | 10 | 18 | 3 | 289 |
-| 360d | 2025-12-21 | 5 | 766 | 11 | 55 | 10 | 483 |
-| last720d | 2024-12-26 | 6 | 987 | 11 | 82 | 13 | 697 |
+| 30d | 2026-11-18 | 2 | 101 | 4 | 5 | 2 | 78 |
+| last60d | 2026-10-19 | 2 | 212 | 4 | 7 | 2 | 157 |
+| 90d | 2026-09-19 | 3 | 290 | 6 | 13 | 2 | 207 |
+| last180d | 2026-06-21 | 3 | 446 | 6 | 19 | 2 | 300 |
+| 360d | 2025-12-23 | 5 | 786 | 7 | 56 | 9 | 494 |
+| last720d | 2024-12-28 | 6 | 1008 | 7 | 83 | 12 | 708 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:45:33Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:12:00Z._
