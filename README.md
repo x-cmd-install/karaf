@@ -14,12 +14,12 @@ x install karaf
 
 ## Code insight
 
-Total: **194,653** lines of code across **2287** files in the top 5 languages.
+Total: **195,509** lines of code across **2291** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 146,182 | 45,952 | 27,022 | 1731 |
-| Xml | 33,677 | 9,201 | 3,257 | 500 |
+| Java | 147,032 | 46,185 | 27,172 | 1735 |
+| Xml | 33,683 | 9,202 | 3,257 | 500 |
 | AsciiDoc | 11,244 | 615 | 3,813 | 47 |
 | JavaScript | 882 | 113 | 103 | 6 |
 | Sass | 640 | 103 | 130 | 3 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 724 · **Forks**: 673 · **Open issues**: 95 · **Contributors**: 175
+- **Stars**: 724 · **Forks**: 673 · **Open issues**: 95 · **Contributors**: 176
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 2511 · **Open PRs**: 8 · **Closed issues**: 83 · **Open issues**: 12 · **Commits**: 10325
+- **Releases**: 6 · **Merged PRs**: 2525 · **Open PRs**: 5 · **Closed issues**: 85 · **Open issues**: 10 · **Commits**: 10332
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 101 | 5 | 5 | 2 | 80 |
-| last60d | 2026-10-20 | 2 | 211 | 5 | 7 | 2 | 159 |
-| 90d | 2026-09-20 | 3 | 290 | 7 | 12 | 2 | 209 |
-| last180d | 2026-06-22 | 3 | 448 | 7 | 19 | 2 | 302 |
-| 360d | 2025-12-24 | 5 | 788 | 8 | 56 | 9 | 496 |
-| last720d | 2024-12-29 | 6 | 1011 | 8 | 83 | 12 | 707 |
+| 30d | 2026-11-20 | 1 | 109 | 4 | 7 | 0 | 64 |
+| last60d | 2026-10-21 | 2 | 220 | 4 | 8 | 0 | 163 |
+| 90d | 2026-09-21 | 3 | 297 | 5 | 14 | 0 | 209 |
+| last180d | 2026-06-23 | 3 | 461 | 5 | 20 | 0 | 310 |
+| 360d | 2025-12-25 | 5 | 800 | 5 | 58 | 7 | 500 |
+| last720d | 2024-12-30 | 6 | 1025 | 5 | 85 | 10 | 714 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:10:32Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:50:35Z._
