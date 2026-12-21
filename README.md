@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `karaf-4.5.0` (2026-11-22)
+- **Latest**: `karaf-4.4.14` (2026-11-22)
 - **Last commit**: 2026-12-19
 
 ## Popularity
@@ -51,18 +51,22 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 2525 · **Open PRs**: 5 · **Closed issues**: 85 · **Open issues**: 10 · **Commits**: 10332
+- **Releases**: 8 · **Merged PRs**: 2525 · **Open PRs**: 7 · **Closed issues**: 85 · **Open issues**: 10 · **Commits**: 10332
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 109 | 4 | 7 | 0 | 64 |
-| last60d | 2026-10-21 | 2 | 220 | 4 | 8 | 0 | 163 |
-| 90d | 2026-09-21 | 3 | 297 | 5 | 14 | 0 | 209 |
-| last180d | 2026-06-23 | 3 | 461 | 5 | 20 | 0 | 310 |
-| 360d | 2025-12-25 | 5 | 800 | 5 | 58 | 7 | 500 |
-| last720d | 2024-12-30 | 6 | 1025 | 5 | 85 | 10 | 714 |
+| 30d | 2026-11-21 | 3 | 103 | 6 | 7 | 0 | 64 |
+| last60d | 2026-10-22 | 4 | 216 | 6 | 8 | 0 | 163 |
+| 90d | 2026-09-22 | 5 | 296 | 7 | 14 | 0 | 209 |
+| last180d | 2026-06-24 | 5 | 461 | 7 | 20 | 0 | 310 |
+| 360d | 2025-12-26 | 7 | 800 | 7 | 56 | 7 | 500 |
+| last720d | 2024-12-31 | 8 | 1025 | 7 | 85 | 10 | 714 |
+
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/karaf). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -73,4 +77,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:50:35Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:22Z._
