@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `karaf-4.4.14` (2026-11-22)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 2525 · **Open PRs**: 14 · **Closed issues**: 85 · **Open issues**: 11 · **Commits**: 10332
+- **Releases**: 8 · **Merged PRs**: 2528 · **Open PRs**: 10 · **Closed issues**: 85 · **Open issues**: 11 · **Commits**: 10334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 92 | 12 | 6 | 1 | 64 |
-| last60d | 2026-10-25 | 4 | 216 | 13 | 8 | 1 | 163 |
-| 90d | 2026-09-25 | 4 | 289 | 14 | 14 | 1 | 209 |
-| last180d | 2026-06-27 | 5 | 459 | 14 | 20 | 1 | 310 |
-| 360d | 2025-12-29 | 7 | 799 | 14 | 56 | 8 | 500 |
-| last720d | 2025-01-03 | 8 | 1021 | 14 | 85 | 11 | 713 |
+| 30d | 2026-11-25 | 2 | 95 | 8 | 6 | 1 | 66 |
+| last60d | 2026-10-26 | 4 | 218 | 9 | 8 | 1 | 165 |
+| 90d | 2026-09-26 | 4 | 291 | 10 | 14 | 1 | 211 |
+| last180d | 2026-06-28 | 5 | 462 | 10 | 20 | 1 | 312 |
+| 360d | 2025-12-30 | 7 | 800 | 10 | 55 | 7 | 502 |
+| last720d | 2025-01-04 | 8 | 1019 | 10 | 85 | 11 | 709 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:57:10Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:50:56Z._
