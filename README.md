@@ -42,8 +42,9 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `karaf-4.4.14` (2026-11-22)
-- **Last commit**: 2026-12-24
+- **Latest**: `karaf-4.4.14` (2026-12-20)
+- **Last commit**: 2026-12-25
+- **Assets in release**: 30
 
 ## Popularity
 
@@ -51,18 +52,53 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 2528 · **Open PRs**: 10 · **Closed issues**: 85 · **Open issues**: 11 · **Commits**: 10334
+- **Releases**: 8 · **Merged PRs**: 2530 · **Open PRs**: 13 · **Closed issues**: 85 · **Open issues**: 11 · **Commits**: 10335
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 95 | 8 | 6 | 1 | 66 |
-| last60d | 2026-10-26 | 4 | 218 | 9 | 8 | 1 | 165 |
-| 90d | 2026-09-26 | 4 | 291 | 10 | 14 | 1 | 211 |
-| last180d | 2026-06-28 | 5 | 462 | 10 | 20 | 1 | 312 |
-| 360d | 2025-12-30 | 7 | 800 | 10 | 55 | 7 | 502 |
-| last720d | 2025-01-04 | 8 | 1019 | 10 | 85 | 11 | 709 |
+| 30d | 2026-11-26 | 2 | 95 | 10 | 5 | 1 | 67 |
+| last60d | 2026-10-27 | 4 | 215 | 12 | 8 | 1 | 166 |
+| 90d | 2026-09-27 | 4 | 293 | 13 | 14 | 1 | 212 |
+| last180d | 2026-06-29 | 5 | 459 | 13 | 20 | 1 | 313 |
+| 360d | 2025-12-31 | 7 | 802 | 13 | 55 | 7 | 503 |
+| last720d | 2025-01-05 | 8 | 1007 | 13 | 85 | 11 | 701 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [apache-karaf-4.5.1-src.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.tar.gz) | 42.5 MiB | `native/unknown` |
+| [apache-karaf-4.5.1-src.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1-src.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.tar.gz.sha512) | 160 B | `other` |
+| [apache-karaf-4.5.1-src.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.zip) | 47.1 MiB | `other` |
+| [apache-karaf-4.5.1-src.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.zip.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1-src.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.zip.sha512) | 157 B | `other` |
+| [apache-karaf-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.tar.gz) | 34.9 MiB | `native/unknown` |
+| [apache-karaf-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.tar.gz.sha512) | 156 B | `other` |
+| [apache-karaf-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.zip) | 35.6 MiB | `other` |
+| [apache-karaf-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.zip.sha512) | 153 B | `other` |
+| [apache-karaf-light-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.tar.gz) | 32.0 MiB | `native/unknown` |
+| [apache-karaf-light-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-light-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.tar.gz.sha512) | 162 B | `other` |
+| [apache-karaf-light-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.zip) | 32.8 MiB | `other` |
+| [apache-karaf-light-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-light-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.zip.sha512) | 159 B | `other` |
+| [apache-karaf-minimal-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.tar.gz) | 26.8 MiB | `native/unknown` |
+| [apache-karaf-minimal-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-minimal-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.tar.gz.sha512) | 164 B | `other` |
+| [apache-karaf-minimal-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.zip) | 26.9 MiB | `other` |
+| [apache-karaf-minimal-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-minimal-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.zip.sha512) | 161 B | `other` |
+| [apache-karaf-mix-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.tar.gz) | 75.5 MiB | `native/unknown` |
+| [apache-karaf-mix-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-mix-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.tar.gz.sha512) | 160 B | `other` |
+| [apache-karaf-mix-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip) | 76.4 MiB | `other` |
+| [apache-karaf-mix-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-mix-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.sha512) | 157 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +109,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:50:56Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:54Z._

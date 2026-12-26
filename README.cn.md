@@ -42,8 +42,9 @@ x install karaf
 
 ## 发布
 
-- **最新版本**: `karaf-4.4.14` (2026-11-22)
-- **最近提交**: 2026-12-24
+- **最新版本**: `karaf-4.4.14` (2026-12-20)
+- **最近提交**: 2026-12-25
+- **Release 含资产**: 30 个
 
 ## 流行度
 
@@ -51,18 +52,53 @@ x install karaf
 
 ## 累计统计
 
-- **发布数**: 8 · **已合并 PR**: 2528 · **开放 PR**: 10 · **已关闭 issue**: 85 · **开放 issue**: 11 · **提交数**: 10334
+- **发布数**: 8 · **已合并 PR**: 2530 · **开放 PR**: 13 · **已关闭 issue**: 85 · **开放 issue**: 11 · **提交数**: 10335
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 95 | 8 | 6 | 1 | 66 |
-| last60d | 2026-10-26 | 4 | 218 | 9 | 8 | 1 | 165 |
-| 90d | 2026-09-26 | 4 | 291 | 10 | 14 | 1 | 211 |
-| last180d | 2026-06-28 | 5 | 462 | 10 | 20 | 1 | 312 |
-| 360d | 2025-12-30 | 7 | 800 | 10 | 55 | 7 | 502 |
-| last720d | 2025-01-04 | 8 | 1019 | 10 | 85 | 11 | 709 |
+| 30d | 2026-11-26 | 2 | 95 | 10 | 5 | 1 | 67 |
+| last60d | 2026-10-27 | 4 | 215 | 12 | 8 | 1 | 166 |
+| 90d | 2026-09-27 | 4 | 293 | 13 | 14 | 1 | 212 |
+| last180d | 2026-06-29 | 5 | 459 | 13 | 20 | 1 | 313 |
+| 360d | 2025-12-31 | 7 | 802 | 13 | 55 | 7 | 503 |
+| last720d | 2025-01-05 | 8 | 1007 | 13 | 85 | 11 | 701 |
+
+## Release 资产
+
+| 资产 | 大小 | 目标平台 |
+|------|-----:|----------|
+| [apache-karaf-4.5.1-src.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.tar.gz) | 42.5 MiB | `native/unknown` |
+| [apache-karaf-4.5.1-src.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1-src.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.tar.gz.sha512) | 160 B | `other` |
+| [apache-karaf-4.5.1-src.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.zip) | 47.1 MiB | `other` |
+| [apache-karaf-4.5.1-src.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.zip.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1-src.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.zip.sha512) | 157 B | `other` |
+| [apache-karaf-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.tar.gz) | 34.9 MiB | `native/unknown` |
+| [apache-karaf-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.tar.gz.sha512) | 156 B | `other` |
+| [apache-karaf-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.zip) | 35.6 MiB | `other` |
+| [apache-karaf-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.zip.sha512) | 153 B | `other` |
+| [apache-karaf-light-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.tar.gz) | 32.0 MiB | `native/unknown` |
+| [apache-karaf-light-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-light-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.tar.gz.sha512) | 162 B | `other` |
+| [apache-karaf-light-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.zip) | 32.8 MiB | `other` |
+| [apache-karaf-light-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-light-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-light-4.5.1.zip.sha512) | 159 B | `other` |
+| [apache-karaf-minimal-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.tar.gz) | 26.8 MiB | `native/unknown` |
+| [apache-karaf-minimal-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-minimal-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.tar.gz.sha512) | 164 B | `other` |
+| [apache-karaf-minimal-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.zip) | 26.9 MiB | `other` |
+| [apache-karaf-minimal-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-minimal-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-minimal-4.5.1.zip.sha512) | 161 B | `other` |
+| [apache-karaf-mix-4.5.1.tar.gz](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.tar.gz) | 75.5 MiB | `native/unknown` |
+| [apache-karaf-mix-4.5.1.tar.gz.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.tar.gz.asc) | 870 B | `other` |
+| [apache-karaf-mix-4.5.1.tar.gz.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.tar.gz.sha512) | 160 B | `other` |
+| [apache-karaf-mix-4.5.1.zip](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip) | 76.4 MiB | `other` |
+| [apache-karaf-mix-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.asc) | 870 B | `other` |
+| [apache-karaf-mix-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.sha512) | 157 B | `other` |
 
 ## 改进这些数据
 
@@ -73,4 +109,4 @@ karaf 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T05:50:58Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T05:45:56Z._
