@@ -14,11 +14,11 @@ x install karaf
 
 ## Code insight
 
-Total: **195,509** lines of code across **2291** files in the top 5 languages.
+Total: **195,512** lines of code across **2291** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 147,032 | 46,185 | 27,172 | 1735 |
+| Java | 147,035 | 46,185 | 27,172 | 1735 |
 | Xml | 33,683 | 9,202 | 3,257 | 500 |
 | AsciiDoc | 11,244 | 615 | 3,813 | 47 |
 | JavaScript | 882 | 113 | 103 | 6 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `karaf-4.4.14` (2026-12-20)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-26
 - **Assets in release**: 30
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 2530 · **Open PRs**: 13 · **Closed issues**: 85 · **Open issues**: 11 · **Commits**: 10335
+- **Releases**: 8 · **Merged PRs**: 2531 · **Open PRs**: 11 · **Closed issues**: 85 · **Open issues**: 11 · **Commits**: 10336
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 95 | 10 | 5 | 1 | 67 |
-| last60d | 2026-10-27 | 4 | 215 | 12 | 8 | 1 | 166 |
-| 90d | 2026-09-27 | 4 | 293 | 13 | 14 | 1 | 212 |
-| last180d | 2026-06-29 | 5 | 459 | 13 | 20 | 1 | 313 |
-| 360d | 2025-12-31 | 7 | 802 | 13 | 55 | 7 | 503 |
-| last720d | 2025-01-05 | 8 | 1007 | 13 | 85 | 11 | 701 |
+| 30d | 2026-11-27 | 2 | 95 | 8 | 4 | 1 | 62 |
+| last60d | 2026-10-28 | 4 | 214 | 10 | 8 | 1 | 156 |
+| 90d | 2026-09-28 | 4 | 289 | 11 | 14 | 1 | 198 |
+| last180d | 2026-06-30 | 5 | 458 | 11 | 20 | 1 | 306 |
+| 360d | 2026-01-01 | 7 | 803 | 11 | 55 | 7 | 504 |
+| last720d | 2025-01-06 | 8 | 1006 | 11 | 85 | 11 | 681 |
 
 ## Release assets
 
@@ -100,6 +100,10 @@ Lowest-scoring checks:
 | [apache-karaf-mix-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.asc) | 870 B | `other` |
 | [apache-karaf-mix-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.sha512) | 157 B | `other` |
 
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/karaf). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `karaf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +113,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:54Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:34:18Z._
