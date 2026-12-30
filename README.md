@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 2534 · **Open PRs**: 12 · **Closed issues**: 85 · **Open issues**: 12 · **Commits**: 10337
+- **Releases**: 8 · **Merged PRs**: 2534 · **Open PRs**: 13 · **Closed issues**: 85 · **Open issues**: 12 · **Commits**: 10337
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 98 | 9 | 4 | 2 | 63 |
-| last60d | 2026-10-30 | 4 | 211 | 11 | 7 | 2 | 157 |
-| 90d | 2026-09-30 | 4 | 282 | 12 | 12 | 2 | 199 |
-| last180d | 2026-07-02 | 5 | 458 | 12 | 20 | 2 | 307 |
-| 360d | 2026-01-03 | 7 | 806 | 12 | 55 | 8 | 505 |
-| last720d | 2025-01-08 | 8 | 1009 | 12 | 85 | 12 | 669 |
+| 30d | 2026-11-30 | 2 | 93 | 10 | 4 | 2 | 63 |
+| last60d | 2026-10-31 | 4 | 211 | 12 | 7 | 2 | 157 |
+| 90d | 2026-10-01 | 4 | 277 | 13 | 11 | 2 | 199 |
+| last180d | 2026-07-03 | 5 | 454 | 13 | 20 | 2 | 307 |
+| 360d | 2026-01-04 | 7 | 806 | 13 | 55 | 8 | 505 |
+| last720d | 2025-01-09 | 8 | 1008 | 13 | 85 | 12 | 669 |
 
 ## Release assets
 
@@ -100,10 +100,6 @@ Lowest-scoring checks:
 | [apache-karaf-mix-4.5.1.zip.asc](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.asc) | 870 B | `other` |
 | [apache-karaf-mix-4.5.1.zip.sha512](https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-mix-4.5.1.zip.sha512) | 157 B | `other` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/karaf). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `karaf` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +109,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:09:17Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:07:23Z._
