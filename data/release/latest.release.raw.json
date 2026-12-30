@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 160,
       "digest": "sha256:b473a270e3f3b7a02c20de014f50766f764e18c8a94446c0e8e154073d432da5",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-20T09:08:21Z",
       "updated_at": "2026-12-20T09:08:22Z",
       "browser_download_url": "https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.tar.gz.sha512"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 157,
       "digest": "sha256:0946b13c74a141977f41f5208972ffe4ac5aa9d748e8ac8e997aac22e03874ea",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-20T09:08:25Z",
       "updated_at": "2026-12-20T09:08:26Z",
       "browser_download_url": "https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1-src.zip.sha512"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 156,
       "digest": "sha256:7c67b9b7b1f0bd03619f14a7715970bb045c5ef25c284c5a442ab654148363ad",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-20T09:08:28Z",
       "updated_at": "2026-12-20T09:08:29Z",
       "browser_download_url": "https://github.com/apache/karaf/releases/download/karaf-4.5.1/apache-karaf-4.5.1.tar.gz.sha512"
