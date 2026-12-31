@@ -14,11 +14,11 @@ x install karaf
 
 ## Code insight
 
-Total: **195,512** lines of code across **2291** files in the top 5 languages.
+Total: **195,513** lines of code across **2291** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 147,035 | 46,185 | 27,172 | 1735 |
+| Java | 147,036 | 46,185 | 27,172 | 1735 |
 | Xml | 33,683 | 9,202 | 3,257 | 500 |
 | AsciiDoc | 11,244 | 615 | 3,813 | 47 |
 | JavaScript | 882 | 113 | 103 | 6 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `karaf-4.4.14` (2026-12-20)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 - **Assets in release**: 30
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 2534 · **Open PRs**: 13 · **Closed issues**: 85 · **Open issues**: 12 · **Commits**: 10337
+- **Releases**: 8 · **Merged PRs**: 2535 · **Open PRs**: 13 · **Closed issues**: 85 · **Open issues**: 12 · **Commits**: 10338
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 93 | 10 | 4 | 2 | 63 |
-| last60d | 2026-10-31 | 4 | 211 | 12 | 7 | 2 | 157 |
-| 90d | 2026-10-01 | 4 | 277 | 13 | 11 | 2 | 199 |
-| last180d | 2026-07-03 | 5 | 454 | 13 | 20 | 2 | 307 |
-| 360d | 2026-01-04 | 7 | 806 | 13 | 55 | 8 | 505 |
-| last720d | 2025-01-09 | 8 | 1008 | 13 | 85 | 12 | 669 |
+| 30d | 2026-12-01 | 2 | 94 | 10 | 4 | 2 | 64 |
+| last60d | 2026-11-01 | 4 | 212 | 12 | 7 | 2 | 158 |
+| 90d | 2026-10-02 | 4 | 274 | 13 | 11 | 2 | 200 |
+| last180d | 2026-07-04 | 5 | 455 | 13 | 19 | 2 | 308 |
+| 360d | 2026-01-05 | 7 | 807 | 13 | 54 | 8 | 506 |
+| last720d | 2025-01-10 | 8 | 1009 | 13 | 85 | 12 | 669 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for karaf lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:07:23Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:12:32Z._
